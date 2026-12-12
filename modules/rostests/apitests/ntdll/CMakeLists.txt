@@ -205,6 +205,7 @@ list(APPEND SOURCE
     NtdllDefWindowProc.c
     PsAttributeProbe.c
     probelib.c
+    QueryPadding.c
     RtlAllocateHeap.c
     RtlCreateTagHeap.c
     RtlBitmap.c
